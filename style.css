@@ -148,7 +148,7 @@
       justify-content: center;
       gap: 1em;
       padding: 0.8em;
-      margin-top: 8%;
+      margin-top: -15%;
   }
   .cr-time > span {
       font-size: 18px;
@@ -215,10 +215,10 @@ margin-left: 68%;
 }
   .parrafo2{
   text-align: center;
-              font-family: "Poppins", sans-serif;
-       font-size: 18px;
+ font-family: "Poppins", sans-serif;
+       font-size: 25px;
        color: #d0929a;
-       margin-top: 10%;
+       margin-top: -15%;
        line-height: 2,8%;
        margin: 10%;
   }
@@ -654,9 +654,13 @@ margin-left: 48%;
  }
 
 
-
+.fotouno{
+  width: 90%;
+  margin-left: 5%;
+  margin-top: 12%;
+}
 .calendario{
-  width: 70%;
+  width: 100%;
   margin-top: 8%;
    display: block;
     margin-left: auto;
